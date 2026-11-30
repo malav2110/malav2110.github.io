@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 680" width="420" height="680" role="img" aria-labelledby="check-layers-title check-layers-desc">
+  <title id="check-layers-title">Layers of checks on a generated explanation</title>
+  <desc id="check-layers-desc">Five layers, top to bottom. Skill instructions tell the agent what a page may claim and how to link code, but the agent doesn't always follow them. The validator checks each finished page's source links and quiz, but a check can pass pages it should fail. Broken test pages, one per check, each prove that check can fail, but a new check can break pages that already exist. CI runs the validator on every published sample, but no check can judge whether a claim is fair or true. The reader opens any file:line link and checks the source.</desc>
+  <style>
+    .bg { fill: #ffffff; }
+    .box { fill: #f5f6f8; stroke: #c5cbd3; stroke-width: 1.5; }
+    .box-reader { fill: #edf3ff; stroke: #4f74c8; stroke-width: 1.5; }
+    .name { font: 600 16px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #1a1d21; }
+    .text { font: 400 14px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #3b424c; }
+    .note { font: italic 400 13px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #5c6470; }
+    .arrow { stroke: #8b939e; stroke-width: 1.5; fill: none; }
+    .head { fill: #8b939e; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #16181c; }
+      .box { fill: #22262c; stroke: #3d444e; }
+      .box-reader { fill: #1b2640; stroke: #7b9ae6; }
+      .name { fill: #eceef1; }
+      .text { fill: #c3c8cf; }
+      .note { fill: #a3aab4; }
+      .arrow { stroke: #6f7782; }
+      .head { fill: #6f7782; }
+    }
+  </style>
+
+  <rect class="bg" width="420" height="680" rx="12"/>
+
+  <rect class="box" x="16" y="16" width="388" height="88" rx="8"/>
+  <text class="name" x="32" y="46">Skill instructions</text>
+  <text class="text" x="32" y="70">Tell the agent what a page may claim</text>
+  <text class="text" x="32" y="90">and how to link code</text>
+  <line class="arrow" x1="48" y1="108" x2="48" y2="147"/>
+  <path class="head" d="M43 146 L53 146 L48 154 Z"/>
+  <text class="note" x="64" y="134">the agent doesn't always follow them</text>
+
+  <rect class="box" x="16" y="156" width="388" height="88" rx="8"/>
+  <text class="name" x="32" y="186">Validator</text>
+  <text class="text" x="32" y="210">Checks each finished page's source</text>
+  <text class="text" x="32" y="230">links and quiz</text>
+  <line class="arrow" x1="48" y1="248" x2="48" y2="287"/>
+  <path class="head" d="M43 286 L53 286 L48 294 Z"/>
+  <text class="note" x="64" y="274">a check can pass pages it should fail</text>
+
+  <rect class="box" x="16" y="296" width="388" height="88" rx="8"/>
+  <text class="name" x="32" y="326">Broken test pages</text>
+  <text class="text" x="32" y="350">One per check, each proving</text>
+  <text class="text" x="32" y="370">its check can fail</text>
+  <line class="arrow" x1="48" y1="388" x2="48" y2="427"/>
+  <path class="head" d="M43 426 L53 426 L48 434 Z"/>
+  <text class="note" x="64" y="414">a new check can break pages that already exist</text>
+
+  <rect class="box" x="16" y="436" width="388" height="88" rx="8"/>
+  <text class="name" x="32" y="466">CI</text>
+  <text class="text" x="32" y="490">Runs the validator on every</text>
+  <text class="text" x="32" y="510">published sample</text>
+  <line class="arrow" x1="48" y1="528" x2="48" y2="567"/>
+  <path class="head" d="M43 566 L53 566 L48 574 Z"/>
+  <text class="note" x="64" y="554">no check can judge whether a claim is fair or true</text>
+
+  <rect class="box-reader" x="16" y="576" width="388" height="88" rx="8"/>
+  <text class="name" x="32" y="606">The reader</text>
+  <text class="text" x="32" y="630">Opens any file:line link and</text>
+  <text class="text" x="32" y="650">checks the source</text>
+</svg>
